@@ -1,0 +1,1 @@
+[text]https://link-target.net/940230/checkpoint(url)
